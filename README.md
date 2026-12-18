@@ -1,3 +1,5 @@
 # testrepo
 
-It is a markdown fiel in a repository
+# Editiong the file
+
+It is a markdown file in this repository
